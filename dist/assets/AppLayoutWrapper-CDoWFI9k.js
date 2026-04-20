@@ -1,0 +1,1 @@
+import{A as o}from"./AppLayout-B4itIVyA.js";import{d as t,x as r,l as a,p,k as n,M as s}from"./index-DEOgXxCU.js";const i=t({__name:"AppLayoutWrapper",setup(_){return(c,u)=>{const e=s("router-view");return p(),r(o,null,{default:a(()=>[n(e)]),_:1})}}});export{i as default};
